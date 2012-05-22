@@ -9,8 +9,8 @@ this:
 set :database, 'sqlite:///db/development.db'
 ```
 
-Notice the extra backslash (3 slashes after `sqlite:` instead of 2). That's what this wiki page is for, to warn
-you about that backslash.
+Notice the extra slash (3 slashes after `sqlite:` instead of 2). That's what this wiki page is for, to warn
+you about that slash.
 
 Note that you have to create the folder for the database before
 running your app, otherwise the connection to the database won't succeed.
