@@ -5,4 +5,4 @@ easily:
 ActiveRecord::Migrator.migrations_paths = "another/directory"
 ```
 
-It's maybe best to put this in your `Rakefile (after requiring your application).
+It's maybe best to put this in your `Rakefile` (after requiring your application).
