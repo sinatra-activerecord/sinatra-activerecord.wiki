@@ -1,4 +1,4 @@
-Besides with an URL, you can also setup your database with a hash or a YAML file.
+Beside a URL, you can also setup your database with a hash or a YAML file.
 
 ## Hash
 
